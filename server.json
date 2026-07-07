@@ -3,7 +3,7 @@
   "name": "io.github.jrelph/ripe-atlas",
   "title": "RIPE Atlas",
   "description": "RIPE Atlas network measurements — ping, traceroute, DNS, TLS, HTTP, NTP, and probes",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "repository": {
     "url": "https://github.com/jrelph/ripe-atlas-mcp",
     "source": "github"
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "ripe-atlas-mcp-server",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },
